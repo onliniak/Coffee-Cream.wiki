@@ -2,7 +2,9 @@
 
 We support all modern browsers like lastly Chrome or Firefox.
 
-## A bit longer answer: We support all browsers with HTML5 and CSS3 support.
+## A bit longer answer: 
+
+We support all browsers with HTML5 and CSS3 support.
 
 We have limited support for older browsers (html4 and css1).
 
@@ -22,7 +24,6 @@ Possible problems :
 - Konqueror 4.4 Debian 6 // unable to test due to SSL issues
 - Firefox 4.0.1 and 5.0.1 Debian testing // broken look ( no CSS )
 - Opera 10.53 and 10.60 Debian 6 // Should be possible to use, problem with display 2 background colours in the same time
-- Lynx 2.8.8 Ubuntu 12.0.4 // broken look ( no CSS )
 - Firefox 3.6.27 Debian Testing // Should be possible to use, broken look ( menu is OK, but post not )
 - Chrome 41 MacOSX // broken look ( white page )
 
