@@ -26,6 +26,7 @@ Possible problems :
 - Opera 10.53 and 10.60 Debian 6 // Should be possible to use, problem with display 2 background colours in the same time
 - Firefox 3.6.27 Debian Testing // Should be possible to use, broken look ( menu is OK, but post not )
 - Chrome 41 MacOSX // broken look ( white page )
+- IE
 
 Should be OK : 
 
@@ -40,3 +41,4 @@ Should be OK :
 - Palemoon 26.5.0 and later Windows XP
 - Reconq 1.1 and later Ubuntu 9.10
 - Safari 9.1.3 Mac OSX 10.8
+- IE 10 (Edge) and later Windows 7
