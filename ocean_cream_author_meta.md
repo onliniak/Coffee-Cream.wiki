@@ -1,5 +1,5 @@
 TLDR: Custom wrapper for author_meta
-
+```
 // Destination: author.php
 // Arguments: $ocean_cream_author_field = $field from https://codex.wordpress.org/Template_Tags/the_author_meta
 // 			  $ocean_cream_author_localization = name of field in ocean_cream.pot file.
@@ -29,3 +29,4 @@ function ocean_cream_author_meta(
         echo $ocean_cream_author_class_body_end;
     };
 };
+```
